@@ -7,8 +7,10 @@ Claude Sonnet 5.5 was used to aid in scripting for the nucleotide composition an
 **Input files for Fig4_NTComposition.R**: 
 - hgt_cds.fasta: Nucleotide sequences for high-quality _cdtB_ sequences
 - hosts.tsv: contains age data for each HGT event
-- See the Dryad repository for alignment files for host BUSCOs
+- See the Dryad repository for alignment files for host BUSCOs.
+
+FigS6.pdf is a high resolution version of the heatmap and forest plots resulting from these analyses.
 
 **Input files for Fig4_cdtBgenetree.R**:
-- cdtBtiplabels.csv: encodes tip states for the gene phylogeny
-- phylogeny: rooted gene phylogeny
+- cdtB_tiplabels.csv: encodes tip states for the gene phylogeny
+- 261120_kpiccdtb.nexus: rooted gene phylogeny
