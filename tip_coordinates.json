@@ -5621,15 +5621,15 @@
       "val_cdtb": 1
     },
     {
-      "label": "ZAPRIONUS_LINEOSUS",
-      "y_pct": 34.2174,
-      "tt_states": "<b><i>Zaprionus lineosus<\/i><\/b><br>Defense type: NA<br>Source: NA<br>DOI: NA<br>Notes: NA",
-      "tt_ppo1": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO1 copy number: 1<br>Annotation notes: Intact",
-      "tt_ppo2": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO2 copy number: 1<br>Annotation notes: Intact",
-      "tt_ppo3": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO3 copy number: 0<br>Annotation notes: Intact",
-      "tt_ppo4": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO4 copy number: 0<br>Annotation notes: Intact",
-      "tt_cdtb": "<b><i>Zaprionus lineosus<\/i><\/b><br>cdtB copy number: 1<br>cdtB exon count: 1<br>Annotation notes: Intact",
-      "tt_full": "<b><i>Zaprionus lineosus<\/i><\/b><br>Taxonomy: Drosophilidae > Drosophilinae > Drosophilini > Drosophilina > Drosophiliti > Zaprionus > Anaprionus<br>Defense mechanism: NA<br>PPO1 copy number: 1<br>PPO2 copy number: 1<br>PPO3 copy number: 0<br>PPO4 copy number: 0<br>cdtB copy number: 1",
+      "label": "ZYGOTHRICA_FLAVOFINIRA",
+      "y_pct": 53.8717,
+      "tt_states": "<b><i>Zygothrica flavofinira<\/i><\/b><br>Defense type: NA<br>Source: NA<br>DOI: NA<br>Notes: NA",
+      "tt_ppo1": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO1 copy number: 1<br>Annotation notes: Intact",
+      "tt_ppo2": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO2 copy number: 1<br>Annotation notes: Intact",
+      "tt_ppo3": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO3 copy number: 0<br>Annotation notes: Intact",
+      "tt_ppo4": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO4 copy number: 0<br>Annotation notes: Intact",
+      "tt_cdtb": "<b><i>Zygothrica flavofinira<\/i><\/b><br>cdtB copy number: 1<br>cdtB exon count: 1<br>Annotation notes: Intact",
+      "tt_full": "<b><i>Zygothrica flavofinira<\/i><\/b><br>Taxonomy: Drosophilidae > Drosophilinae > Drosophilini > Drosophilina > Drosophiliti > Zaprionus > Anaprionus<br>Defense mechanism: NA<br>PPO1 copy number: 1<br>PPO2 copy number: 1<br>PPO3 copy number: 0<br>PPO4 copy number: 0<br>cdtB copy number: 1",
       "val_ppo3": 0,
       "val_ppo4": 0,
       "val_cdtb": 1
@@ -5762,18 +5762,18 @@
       "val_cdtb": 0
     },
     {
-      "label": "ZYGOTHRICA_FLAVOFINIRA",
-      "y_pct": 53.8717,
-      "tt_states": "<b><i>Zygothrica flavofinira<\/i><\/b><br>Defense type: NA<br>Source: NA<br>DOI: NA<br>Notes: NA",
-      "tt_ppo1": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO1 copy number: 1<br>Annotation notes: Incomplete evidence",
-      "tt_ppo2": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO2 copy number: 1<br>Annotation notes: Incomplete evidence",
-      "tt_ppo3": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO3 copy number: 0<br>Annotation notes: Intact",
-      "tt_ppo4": "<b><i>Zygothrica flavofinira<\/i><\/b><br>PPO4 copy number: 0<br>Annotation notes: Intact",
-      "tt_cdtb": "<b><i>Zygothrica flavofinira<\/i><\/b><br>cdtB copy number: 1<br>cdtB exon count: 1<br>Annotation notes: Intact",
-      "tt_full": "<b><i>Zygothrica flavofinira<\/i><\/b><br>Taxonomy: Drosophilidae > Drosophilinae > Drosophilini > Drosophilina > Drosophiliti > Zygothrica > > > samoaensis<br>Defense mechanism: NA<br>PPO1 copy number: 1<br>PPO2 copy number: 1<br>PPO3 copy number: 0<br>PPO4 copy number: 0<br>cdtB copy number: 1",
+      "label": "ZAPRIONUS_LINEOSUS",
+      "y_pct": 34.2174,
+      "tt_states": "<b><i>Zaprionus lineosus<\/i><\/b><br>Defense type: NA<br>Source: NA<br>DOI: NA<br>Notes: NA",
+      "tt_ppo1": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO1 copy number: 1<br>Annotation notes: Incomplete evidence",
+      "tt_ppo2": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO2 copy number: 1<br>Annotation notes: Incomplete evidence",
+      "tt_ppo3": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO3 copy number: 0<br>Annotation notes: Intact",
+      "tt_ppo4": "<b><i>Zaprionus lineosus<\/i><\/b><br>PPO4 copy number: 0<br>Annotation notes: Intact",
+      "tt_cdtb": "<b><i>Zaprionus lineosus<\/i><\/b><br>cdtB copy number: 0<br>cdtB exon count: NA<br>Annotation notes: Intact",
+      "tt_full": "<b><i>Zaprionus lineosus<\/i><\/b><br>Taxonomy: Drosophilidae > Drosophilinae > Drosophilini > Drosophilina > Drosophiliti > Zygothrica > > > samoaensis<br>Defense mechanism: NA<br>PPO1 copy number: 1<br>PPO2 copy number: 1<br>PPO3 copy number: 0<br>PPO4 copy number: 0<br>cdtB copy number: 1",
       "val_ppo3": 0,
       "val_ppo4": 0,
-      "val_cdtb": 1
+      "val_cdtb": 0
     },
     {
       "label": "ZYGOTHRICA_QUINTAMACULATA",
