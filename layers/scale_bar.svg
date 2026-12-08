@@ -7,10 +7,7 @@
         fill: none;
       }
 
-      .st3 {
-        fill: #333;
-        font-family: ArialMT, Arial;
-        font-size: 8.5px;
+      .st3, .st4 {
         isolation: isolate;
       }
 
@@ -23,11 +20,17 @@
         stroke-linejoin: round;
       }
 
+      .st4 {
+        fill: #333;
+        font-family: ArialMT, Arial;
+        font-size: 8.5px;
+      }
+
       .st2 {
         stroke-width: .9px;
       }
 
-      .st4 {
+      .st5 {
         clip-path: url(#clippath);
       }
     </style>
@@ -36,30 +39,42 @@
     </clipPath>
   </defs>
   <rect class="st0" width="1008" height="6081.1"/>
-  <g class="st4">
+  <g class="st5">
     <g>
       <rect class="st0" width="1008" height="6081.1"/>
       <rect class="st0" width="1008" height="6081.1"/>
       <line class="st1" x1="16.6" y1="5927.1" x2="294.9" y2="5927.1"/>
-      <line class="st1" x1="16.6" y1="5941.3" x2="16.6" y2="5913"/>
+      <line class="st1" x1="16.6" y1="5934.4" x2="16.6" y2="5920.3"/>
       <path class="st2" d="M51.4,5913"/>
       <path class="st2" d="M51.4,5941.3"/>
-      <line class="st1" x1="86.2" y1="5941.3" x2="86.2" y2="5913"/>
+      <line class="st1" x1="86.2" y1="5934.4" x2="86.2" y2="5920.3"/>
       <path class="st2" d="M121,5913"/>
       <path class="st2" d="M121,5941.3"/>
-      <line class="st1" x1="155.8" y1="5941.3" x2="155.8" y2="5913"/>
+      <line class="st1" x1="155.8" y1="5934.4" x2="155.8" y2="5920.3"/>
       <path class="st2" d="M190.5,5913"/>
       <path class="st2" d="M190.5,5941.3"/>
-      <line class="st1" x1="225.3" y1="5941.3" x2="225.3" y2="5913"/>
+      <line class="st1" x1="225.3" y1="5934.4" x2="225.3" y2="5920.3"/>
       <path class="st2" d="M260.1,5913"/>
       <path class="st2" d="M260.1,5941.3"/>
-      <line class="st1" x1="294.9" y1="5941.3" x2="294.9" y2="5913"/>
-      <text class="st3" transform="translate(11.9 5954.5)"><tspan x="0" y="0">80</tspan></text>
-      <text class="st3" transform="translate(81.5 5954.5)"><tspan x="0" y="0">60</tspan></text>
-      <text class="st3" transform="translate(151 5954.5)"><tspan x="0" y="0">40</tspan></text>
-      <text class="st3" transform="translate(220.6 5954.5)"><tspan x="0" y="0">20</tspan></text>
-      <text class="st3" transform="translate(292.5 5954.5)"><tspan x="0" y="0">0</tspan></text>
-      <text class="st3" transform="translate(116.8 5977.6)"><tspan x="0" y="0">Millions of years ago</tspan></text>
+      <line class="st1" x1="294.9" y1="5934.4" x2="294.9" y2="5920.3"/>
+      <g class="st3">
+        <text class="st4" transform="translate(11.9 5944.5)"><tspan x="0" y="0">80</tspan></text>
+      </g>
+      <g class="st3">
+        <text class="st4" transform="translate(81.5 5944.5)"><tspan x="0" y="0">60</tspan></text>
+      </g>
+      <g class="st3">
+        <text class="st4" transform="translate(151 5944.5)"><tspan x="0" y="0">40</tspan></text>
+      </g>
+      <g class="st3">
+        <text class="st4" transform="translate(220.6 5944.5)"><tspan x="0" y="0">20</tspan></text>
+      </g>
+      <g class="st3">
+        <text class="st4" transform="translate(292.5 5944.5)"><tspan x="0" y="0">0</tspan></text>
+      </g>
+      <g class="st3">
+        <text class="st4" transform="translate(116.8 5957.6)"><tspan x="0" y="0">Millions of years ago</tspan></text>
+      </g>
     </g>
   </g>
 </svg>
