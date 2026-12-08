@@ -54,7 +54,7 @@
 53,157,DROSOPHILA_NIGROSPARSA,Drosophila nigrosparsa,1,inc,1,inc,0,intact,0,intact,,only evidence for PPO1/2,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
 54,158,DROSOPHILA_MACULINOTATA,Drosophila maculinotata,1,intact,1,intact,0,intact,0,intact,,,1,2,intact,1,1,NA,NA,NA,NA,NA,NA
 55,166,HIRTODROSOPHILA_ALBORALIS,Hirtodrosophila alboralis,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
-56,167,ZAPRIONUS_LINEOSUS,Zaprionus lineosus,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
+56,167,ZYGOTHRICA_FLAVOFINIRA,Zygothrica flavofinira,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
 57,168,HIRTODROSOPHILA_TRIVITTATA,Hirtodrosophila trivittata,2,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
 58,170,DETTOPSOMYIA_NIGROVITTATA,Dettopsomyia nigrovittata,1,inc,1,inc,0,intact,0,intact,,only evidence for PPO1/2,1,3,intact,1,11,NA,NA,NA,NA,NA,NA
 59,174,DROSOPHILA_RELLIMA,Drosophila rellima,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
@@ -83,7 +83,7 @@
 82,238,ZAPRIONUS_MEGALORCHIS,Zaprionus megalorchis,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,3,NA,NA,NA,NA,NA,NA
 83,239,ZAPRIONUS_ORNATUS,Zaprionus ornatus,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,3,NA,NA,NA,NA,NA,NA
 84,240,ZAPRIONUS_GHESQUIEREI,Zaprionus ghesquierei,1,intact,1,intact,0,intact,0,intact,,,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
-85,249,ZYGOTHRICA_FLAVOFINIRA,Zygothrica flavofinira,1,inc,1,inc,0,intact,0,intact,,only evidence for PPO1/2,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
+85,249,ZAPRIONUS_LINEOSUS,Zaprionus lineosus,1,inc,1,inc,0,intact,0,intact,,only evidence for PPO1/2,1,1,intact,1,1,NA,NA,NA,NA,NA,NA
 86,314,DROSOPHILA_BIARMIPES,Drosophila biarmipes,1,intact,1,intact,1,intact,0,intact,,,1,3,intact,1,8,,"Encapsulation and melanization, neither melanization nor encapsulation",Kacsoh 2012,https://etd.library.emory.edu/concern/etds/k0698840f?locale=fr,"1,4",1
 87,320,DROSOPHILA_PROLONGATA,Drosophila prolongata,1,intact,1,intact,2,intact,0,intact,,,0,NA,intact,0,0,NA,NA,NA,NA,NA,NA
 88,339,DROSOPHILA_VALLISMAIA,Drosophila vallismaia,1,intact,1,intact,0,intact,0,intact,,,1,3,intact,1,2,NA,NA,NA,NA,NA,NA
